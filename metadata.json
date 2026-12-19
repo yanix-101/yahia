@@ -1,0 +1,6 @@
+{
+  "name": "Plainpad",
+  "description": "A simple, distraction-free writing pad that saves your text locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
